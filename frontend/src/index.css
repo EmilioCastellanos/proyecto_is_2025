@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* 🔹 Personalización del tema */
+@theme {
+  --font-sans: "Montserrat", sans-serif;
+
+  /* Paleta personalizada */
+  --color-brand-50: #C9CAD9;
+  --color-brand-100: #D1D2F9;
+  --color-brand-200: #A3BCF9;
+  --color-brand-300: #7796CB;
+  --color-brand-400: #576490;
+}
+
+/* 🔹 Estilos base globales */
+@layer base {
+  body {
+    @apply font-sans bg-brand-50;
+  }
+
+  h1 {
+    @apply text-3xl;
+  }
+
+  h2 {
+    @apply text-2xl;
+  }
+
+  p {
+    @apply text-base leading-relaxed;
+  }
+}
